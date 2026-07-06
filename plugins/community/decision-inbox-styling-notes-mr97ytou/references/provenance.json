@@ -1,0 +1,19 @@
+{
+  "candidateId": "16372df1-c123-4ed8-beec-1e5cb0f6d0f5",
+  "projectId": "7db2b6c6-278d-4129-b6f6-23bc5dca7092",
+  "runId": "00e55dc0-cc49-49a7-90fb-2f9e9b1aa2b3",
+  "conversationId": "7d20e18d-2689-42e3-aa10-e0303066396e",
+  "provenance": {
+    "summary": "Detected from handoff-package/tokens/decision-inbox-tokens.md after a successful run.",
+    "detectedAt": 1783342244232
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "handoff-package/tokens/decision-inbox-tokens.md",
+      "label": "handoff-package/tokens/decision-inbox-tokens.md",
+      "size": 2402,
+      "copied": true
+    }
+  ]
+}

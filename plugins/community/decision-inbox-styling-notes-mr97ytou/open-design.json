@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "decision-inbox-styling-notes-mr97ytou",
+  "title": "Decision Inbox Styling Notes",
+  "version": "0.1.0",
+  "description": "These notes capture the approved prototype's visual language for implementation fidelity. They are not a production token contract and do not define repo architecture.",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
